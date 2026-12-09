@@ -1,9 +1,9 @@
 # QGIS Projects
 
-**Student:** Rebecca Warner
-**Course:** GIST 604B – Open Source GIS
-**Module:** Module 2 - QGIS Desktop GIS
-**University of Arizona**
+**Student:** Rebecca Warner  
+**Course:** GIST 604B – Open Source GIS  
+**Module:** Module 2 - QGIS Desktop GIS  
+**University of Arizona**  
 
 ## Project Description
 This repository demonstrates basic understandings of QGIS functionality through the completion of 10 tutorials available on [qgistutorials.com](https://www.qgistutorials.com/en/index.html). Screenshots of the conclusions of these tutorials can be found in the [outputs](outputs/) folder and the QGIS files developed from the tutorials can be found in the [projects](projects/) folder. These tutorials covered map making, projections, data importing, data visualization, raster and vector formatting, joining spatial and tabular data, preforming queries, and a variety of other GIS skills.
